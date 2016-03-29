@@ -1,5 +1,5 @@
 # forward-project
-project example for the Engage Forward training program.
+project example and lesson pages for the Engage Forward training program.
 
 ### Tech used in this project
 - Angular 1 & 2
